@@ -1,0 +1,92 @@
+/* Body styling */
+body {
+    background-color: plum;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center; /* Center all text and elements */
+    animation: fadeInPage 1.5s ease-in-out;
+}
+
+/* Page fade-in animation */
+@keyframes fadeInPage {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Heading */
+h1 {
+    color: red;
+    margin-bottom: 20px;
+    animation: slideIn 1s ease-out;
+}
+
+/* Slide in animation for heading */
+@keyframes slideIn {
+    from { transform: translateX(-100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* Paragraphs */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #fff;
+    animation: fadeInText 2s ease-in;
+}
+
+@keyframes fadeInText {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s, transform 0.3s;
+}
+
+/* Animated underline on hover */
+nav a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: blue;
+    transition: width 0.3s;
+    margin-top: 5px;
+}
+
+nav a:hover {
+    color: blue;
+    transform: scale(1.1);
+}
+
+nav a:hover::after {
+    width: 100%; /* underline expands on hover */
+}
+
+/* Images */
+img {
+    display: block;
+    margin: 20px auto;
+    width: 20%;
+    border-radius: 10px;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer alignment example */
+footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #fff;
+}
